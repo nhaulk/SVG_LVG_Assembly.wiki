@@ -1,1 +1,1 @@
-Welcome to the SVG_LVG_Assembly wiki!
+This is going to serve as a lab notebook for the LVG/SVG genome assembly I've been working on. 
