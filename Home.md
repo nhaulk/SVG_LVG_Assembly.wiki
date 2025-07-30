@@ -1,10 +1,19 @@
 This is going to serve as a lab notebook for the LVG/SVG genome assembly I've been working on. 
 
 ## 7/28/2025
-Today I pushed all of the files from isaac to git. From this point on, I'm going to use this instead of onedrive to make tracking code significantly easier. 
+Today I pushed all of the files from ISAAC to git. From this point on, I'm going to use this instead of onedrive to make tracking code significantly easier. 
 
 Continuing on with the genome finalization, I'm now concatenating the mitochondrial dna with the scaffolds on LVG_p_noec
 
 `cat /lustre/isaac24/scratch/nhaulk/Dlongi_genomes_USDA/LVG_Punaluu_Male/HiC_yahs_p/yahs/LVG_Male.p_ctg_yahsout_noec_scaffolds_final.fa /lustre/isaac24/scratch/nhaulk/Dlongi_genomes_USDA/LVG_Punaluu_Male/MT_p_noec/CM067966.1.fasta > Dlongi_UGA_Male_chr_unpl_mt.fasta`
 
-Next I have to add a line above the mitochondrial contig using shell. The line length started at 3443909 and ended at 3443910. 
+Next I have to add a line above the mitochondrial contig using shell and the sed command to add a space after its name. The line length started at 3443909 and ended at 3443910. 
+
+See commit 68e373f
+
+## 7/30/2025
+
+The first step is to compile the mitochondrial DNA contigs into a list and then remove any From what I can tell, the contig IDs file was already made and put into the mitochondrial DNA folder in raw data, called "contigs_ids.txt" so I'm sticking with that. I then created the files that contain the trash contigs which include the non-anthropoda contigs. 
+
+Next I downloaded Fastaparser from https://github.com/sheinasim-USDA/FastaParser/blob/master/fastaparser.py (will need to be updated with my file paths tomorrow)
+
