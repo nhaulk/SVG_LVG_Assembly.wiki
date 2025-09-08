@@ -17,3 +17,17 @@ The first step is to compile the mitochondrial DNA contigs into a list and then 
 
 Next I downloaded Fastaparser from https://github.com/sheinasim-USDA/FastaParser/blob/master/fastaparser.py (will need to be updated with my file paths tomorrow)
 
+## 9/8/2025
+
+I finally ran fastaparser and got this error: 
+
+`Traceback (most recent call last):
+  File "/lustre/isaac24/scratch/nhaulk/software/FastaParser/fastaparser.py", line 12, in <module>
+    input_file = open(args.records, "r")
+FileNotFoundError: [Errno 2] No such file or directory: '_mt_contigs.txt'`
+
+I've changed the file paths to this: `python $SOFTWARE/FastaParser/fastaparser.py ${RAWDATA}.fasta ${RAWDATA}_trash.txt` and got `FileNotFoundError: [Errno 2] No such file or directory: '/lustre/isaac24/scratch/nhaulk/Dlongi_genomes_USDA/LVG_Punaluu_Male.fasta'`.
+
+I think everything is now up to date but I'll have to connfirm tomorrow. 
+
+See commit 236c4f6
