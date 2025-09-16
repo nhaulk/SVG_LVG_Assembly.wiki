@@ -31,3 +31,17 @@ I've changed the file paths to this: `python $SOFTWARE/FastaParser/fastaparser.p
 I think everything is now up to date but I'll have to connfirm tomorrow. 
 
 See commit 236c4f6
+
+## 9/16/1015 
+
+debris.txt ends up empty which is slightly concerning but oh well. next I've added: 
+
+`cat ${PREFIX}_trash_remaining.lengths >chr.lengths
+
+cat ${PREFIX}_trash_remaining.lengths >unpl.lengths
+
+cat ${PREFIX}_trash_remaining.lengths >mt.length`
+
+to start creating a bed file for the eventual submission of chromosomes, the unplaced contigs, and the mitochondrial genome.
+
+Kelsey chose to manually edit these file down ("which we will selectively delete rows in each to only contain chromosome contigs (chr.lengths), unplaced contigs (unpl.lengths), and the mitochondrial genome (mt.length)") which I don't like doing for reproducibility but I don't think I have much choice. That being said, I'm not sure what even needs to be changed or removed. I think we're going to have to pick a genome before we commit to doing the rest of these analysis. 
