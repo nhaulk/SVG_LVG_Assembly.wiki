@@ -52,16 +52,49 @@ Zane recommended using ragtag to organzie my genomes. I must've deleted the asse
 
 LVG_p_noec: 
 
-`sbatch JuicetoFasta.sh /lustre/isaac24/proj/UTK0312/nathaniel.haulk/Dlongi_genomes/LVGandSVG_Juicebox/LVG_juicebox_p/LVG_Male.p_ctg_noec.review_kac_07-11-25.assembly.assembly /lustre/isaac24/scratch/nhaulk/Dlongi_genomes_USDA/LVG_Punaluu_Male/HiC_yahs_p/LVG_Male.p_ctg_noec_converted.fasta LVG.p_noec`
+`sbatch JtF.sh /lustre/isaac24/proj/UTK0312/nathaniel.haulk/projects/Dlongi_genomes/LVGandSVG_Juicebox/LVG_juicebox_p/LVG_Male.p_ctg_noec.review_kac_07-11-25.assembly.assembly /lustre/isaac24/scratch/nhaulk/Dlongi_genomes_USDA/LVG_Punaluu_Male/HiC_yahs_p/LVG_Male.p_ctg_noec_converted.fasta LVG.p_noec`
 
 LVG_purged_noec: 
 
-`sbatch JuicetoFasta.sh /lustre/isaac24/proj/UTK0312/nathaniel.haulk/Dlongi_genomes/LVGandSVG_Juicebox/LVG_juicebox_files_purged/LVG_Male_primary_purged_noec.review_kac_07-10-25.assembly /lustre/isaac24/scratch/nhaulk/Dlongi_genomes_USDA/LVG_Punaluu_Male/HiC_yahs_purged/LVG_Male_primary_purged_noec_converted.fasta LVG.purged_noec`
+`sbatch JtF.sh /lustre/isaac24/proj/UTK0312/nathaniel.haulk/projects/Dlongi_genomes/LVGandSVG_Juicebox/LVG_juicebox_files_purged/LVG_Male_primary_purged_noec.review_kac_07-10-25.assembly /lustre/isaac24/scratch/nhaulk/Dlongi_genomes_USDA/LVG_Punaluu_Male/HiC_yahs_purged/LVG_Male_primary_purged_noec_converted.fasta LVG.purged_noec`
 
 SVG_p_noec: 
 
-`sbatch JuicetoFasta.sh /lustre/isaac24/proj/UTK0312/nathaniel.haulk/Dlongi_genomes/LVGandSVG_Juicebox/SVG_juicebox_p/SVG_Male.p_ctg_noec.review_kac_07-11-25.assembly.assembly /lustre/isaac24/scratch/nhaulk/Dlongi_genomes_USDA/SVG_Onekahakaha_Male/HiC_yahs_p/SVG_Male.p_ctg_noec_converted.fasta SVG.p_noec`
+`sbatch JtF.sh /lustre/isaac24/proj/UTK0312/nathaniel.haulk/projects/Dlongi_genomes/LVGandSVG_Juicebox/SVG_juicebox_p/SVG_Male.p_ctg_noec.review_kac_07-11-25.assembly.assembly /lustre/isaac24/scratch/nhaulk/Dlongi_genomes_USDA/SVG_Onekahakaha_Male/HiC_yahs_p/SVG_Male.p_ctg_noec_converted.fasta SVG.p_noec`
 
 SVG_purged_noec: 
 
-`sbatch JuicetoFasta.sh /lustre/isaac24/proj/UTK0312/nathaniel.haulk/Dlongi_genomes/LVGandSVG_Juicebox/SVG_juicebox_purged/SVG_Male_primary_purged_noec.review_kac_07-10-25.assembly /lustre/isaac24/scratch/nhaulk/Dlongi_genomes_USDA/SVG_Onekahakaha_Male/HiC_yahs_purged/SVG_Male_primary_purged_noec_converted.fasta SVG.purged_noec`
+`sbatch JtF.sh /lustre/isaac24/proj/UTK0312/nathaniel.haulk/projects/Dlongi_genomes/LVGandSVG_Juicebox/SVG_juicebox_purged/SVG_Male_primary_purged_noec.review_kac_07-10-25.assembly /lustre/isaac24/scratch/nhaulk/Dlongi_genomes_USDA/SVG_Onekahakaha_Male/HiC_yahs_purged/SVG_Male_primary_purged_noec_converted.fasta SVG.purged_noec`
+
+I then made ragtag.sh that runs ragtag on each converted fasta file using the NCBI genome as a reference. 
+
+`sbatch ragtag.sh /lustre/isaac24/proj/UTK0312/nathaniel.haulk/projects/Dlongi_genomes/LVGandSVG_Juicebox/GCF_034640455.1_iyDiaLong2_genomic.fna /lustre/isaac24/proj/UTK0312/nathaniel.haulk/projects/Dlongi_genomes/JtoF_fasta/LVG.purged_noec.fasta`
+
+and no fasta file was produced so I ran this using the original file:
+
+LVG.purged_noec_ragtag
+
+`sbatch ragtag.sh /lustre/isaac24/scratch/nhaulk/Dlongi_genomes_USDA/LVG_Punaluu_Male/HiC_yahs_purged/LVG_Male_primary_purged_noec_converted.fasta /lustre/isaac24/proj/UTK0312/nathaniel.haulk/projects/Dlongi_genomes/JtoF_fasta/LVG.purged_noec.fasta LVG.purged_noec_ragtag` 
+
+and it worked. I then did the same for the rest of the files:
+
+LVG.p:
+
+`sbatch ragtag.sh /lustre/isaac24/scratch/nhaulk/Dlongi_genomes_USDA/LVG_Punaluu_Male/HiC_yahs_p/LVG_Male.p_ctg_noec_converted.fasta LVG.p_noec /lustre/isaac24/proj/UTK0312/nathaniel.haulk/projects/Dlongi_genomes/JtoF_fasta/LVG.p_noec.fasta LVG.p_noec_ragtag`
+
+For whatever reason this one didnt work. 
+
+SVG_purged: 
+
+`sbatch ragtag.sh /lustre/isaac24/scratch/nhaulk/Dlongi_genomes_USDA/SVG_Onekahakaha_Male/HiC_yahs_purged/SVG_Male_primary_purged_noec_converted.fasta /lustre/isaac24/proj/UTK0312/nathaniel.haulk/projects/Dlongi_genomes/JtoF_fasta/SVG.purged_noec.fasta SVG.purged_noec_ragtag`
+
+SVG_p
+
+`sbatch ragtag.sh /lustre/isaac24/scratch/nhaulk/Dlongi_genomes_USDA/SVG_Onekahakaha_Male/HiC_yahs_p/SVG_Male.p_ctg_noec_converted.fasta SVG.p_noec /lustre/isaac24/proj/UTK0312/nathaniel.haulk/projects/Dlongi_genomes/JtoF_fasta/SVG.p_noec.fasta SVG.p_noec_ragtag`
+
+And same thing this didn't work.
+
+Ragtag may have been a bust tbh. It doesn't seem like it aligned things correctly since half of the files didn't work. it seems like its aligning our chunks with whatevers available in the file and since we can't compare to the ncbi file, idk what to compare. Here's the error: `RuntimeError: There are no useful alignments. Check output alignment files.`
+
+
+
