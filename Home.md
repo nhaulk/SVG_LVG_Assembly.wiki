@@ -32,7 +32,7 @@ I think everything is now up to date but I'll have to connfirm tomorrow.
 
 See commit 236c4f6
 
-## 9/16/1015 
+## 9/16/2025 
 
 debris.txt ends up empty which is slightly concerning but oh well. next I've added: 
 
@@ -45,3 +45,23 @@ cat ${PREFIX}_trash_remaining.lengths >mt.length`
 to start creating a bed file for the eventual submission of chromosomes, the unplaced contigs, and the mitochondrial genome.
 
 Kelsey chose to manually edit these file down ("which we will selectively delete rows in each to only contain chromosome contigs (chr.lengths), unplaced contigs (unpl.lengths), and the mitochondrial genome (mt.length)") which I don't like doing for reproducibility but I don't think I have much choice. That being said, I'm not sure what even needs to be changed or removed. I think we're going to have to pick a genome before we commit to doing the rest of these analysis. 
+
+## 9/22/2025
+
+Zane recommended using ragtag to organzie my genomes. I must've deleted the assembly to fasta format so I remade a chunk of code that doesn't convert them to dot in the process and then ran the conversion for each genome:
+
+LVG_p_noec: 
+
+`sbatch JuicetoDot.sh /lustre/isaac24/proj/UTK0312/nathaniel.haulk/Dlongi_genomes/LVGandSVG_Juicebox/LVG_juicebox_p/LVG_Male.p_ctg_noec.review_kac_07-11-25.assembly.assembly /lustre/isaac24/scratch/nhaulk/Dlongi_genomes_USDA/LVG_Punaluu_Male/HiC_yahs_p/LVG_Male.p_ctg_noec_converted.fasta LVG.p_noec.vs_NCBI
+
+LVG_purged_noec: 
+
+`sbatch JuicetoDot.sh /lustre/isaac24/proj/UTK0312/nathaniel.haulk/Dlongi_genomes/LVGandSVG_Juicebox/LVG_juicebox_files_purged/LVG_Male_primary_purged_noec.review_kac_07-10-25.assembly /lustre/isaac24/scratch/nhaulk/Dlongi_genomes_USDA/LVG_Punaluu_Male/HiC_yahs_purged/LVG_Male_primary_purged_noec_converted.fasta LVG.purged_noec.vs_NCBI`
+
+SVG_p_noec: 
+
+`sbatch JuicetoDot.sh /lustre/isaac24/proj/UTK0312/nathaniel.haulk/Dlongi_genomes/LVGandSVG_Juicebox/SVG_juicebox_p/SVG_Male.p_ctg_noec.review_kac_07-11-25.assembly.assembly /lustre/isaac24/scratch/nhaulk/Dlongi_genomes_USDA/SVG_Onekahakaha_Male/HiC_yahs_p/SVG_Male.p_ctg_noec_converted.fasta SVG.p_noec.vs_NCBI`
+
+SVG_purged_noec: 
+
+`sbatch JuicetoDot.sh /lustre/isaac24/proj/UTK0312/nathaniel.haulk/Dlongi_genomes/LVGandSVG_Juicebox/SVG_juicebox_purged/SVG_Male_primary_purged_noec.review_kac_07-10-25.assembly /lustre/isaac24/scratch/nhaulk/Dlongi_genomes_USDA/SVG_Onekahakaha_Male/HiC_yahs_purged/SVG_Male_primary_purged_noec_converted.fasta SVG.purged_noec.vs_NCBI`
