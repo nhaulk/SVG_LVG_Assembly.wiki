@@ -96,5 +96,20 @@ And same thing this didn't work.
 
 Ragtag may have been a bust tbh. It doesn't seem like it aligned things correctly since half of the files didn't work. it seems like its aligning our chunks with whatevers available in the file and since we can't compare to the ncbi file, idk what to compare. Here's the error: `RuntimeError: There are no useful alignments. Check output alignment files.`
 
+## 9/30/2025
+
+After talking with Sheina, she provided the code to arrange the bed files. I used:
+
+`cat $OUTPUTDIR/${PREFIX}_chr.lengths | sort -k2,2 -nr | awk -v OFS='\t' 'BEGIN{sum=0}{sum+=1}{print $1, "0", $2, "Chromosome"sum" [organism = Diachasmimorpha longicaudata][isolate = KC_UGA_2023][location = chromosome][chromosome = " sum "]"}' >$OUTPUTDIR/${PREFIX}_chr.bed
+
+cat $OUTPUTDIR/${PREFIX}_unpl.lengths | sort -k2,2 -nr | awk -v OFS='\t' 'BEGIN{sum=0}{sum+=1}{print $1, "0", $2, $1 " [organism = Diachasmimorpha longicaudata][isolate = KC_UGA_2023]"}' >$OUTPUTDIR/${PREFIX}_unpl.bed
+
+cat $OUTPUTDIR/${PREFIX}_mt.length | awk -v OFS='\t' 'BEGIN{sum=0}{sum+=1}{print $1, "0", $2, "Mitochondria [organism = Diachasmimorpha longicaudata][isolate = KC_UGA_2023][location = mitochondrion][topology = circular][completeness = complete]"}' >$OUTPUTDIR/${PREFIX}_m$`
+
+to organize and rename the chromosomes. 
+
+I ran this and compiled all three into one bed file using cat: `cat LVG_p_noec_chr.bed LVG_p_noec_unpl.bed LVG_p_noec_mt.bed >LVG_p_noec_chr_unpl_mt.bed `.
+
+Unfortunately, now I need to find a way to translate instaASM-bedtools-getfasta-final...
 
 
