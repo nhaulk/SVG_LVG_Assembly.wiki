@@ -112,4 +112,26 @@ I ran this and compiled all three into one bed file using cat: `cat LVG_p_noec_c
 
 Unfortunately, now I need to find a way to translate instaASM-bedtools-getfasta-final...
 
+10/1/2025
+
+Time to assemble a script to use bedtools using: 
+
+`infastaprefix="$1"
+bedprefix="$2"
+outfastaprefic="$3"
+
+bedtools getfasta -nameOnly -fi ${infastaprefix}.fasta -bed ${bedprefix}.bed -fo ${outfastaprefix}.fasta`
+
+
+sbatch bedtools-getfasta.sh LVG_p_noec_trash_remaining LVG_p_noec_chr_unpl_mt LVG_p_noec_chr_unpl_mt
+
+This worked and now has led to two additional roblems. One; I don't know how to go back and convert this into a juicebox file.
+
+For now I created synteny.sh to try and align the fasta file with the ncbi file and keep getting this error: 
+
+`terminate called after throwing an instance of 'std::runtime_error'
+  what():  Unsupported format
+/var/spool/slurm/spool/job4464227/slurm_script: line 27: 3591110 Aborted                 (core dumped) nucmer -p ${PREFIX} LVG_nucmer_ready_wrapped.fasta $NCBI_DATA`
+
+Turns out the NCBI file had been overwritten somehow 👍. I tried a synteny_mm as well using minimap hence the additional file. I think that my syteny.sh is overwriting things in the original file so I may need to go back and rewrite everything later. It's gonna take about 3-4 hours to run the synteny program so I will wait till tomorrow to interpret.
 
