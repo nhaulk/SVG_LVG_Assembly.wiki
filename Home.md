@@ -125,7 +125,7 @@ bedtools getfasta -nameOnly -fi ${infastaprefix}.fasta -bed ${bedprefix}.bed -fo
 
 sbatch bedtools-getfasta.sh LVG_p_noec_trash_remaining LVG_p_noec_chr_unpl_mt LVG_p_noec_chr_unpl_mt
 
-This worked and now has led to two additional roblems. One; I don't know how to go back and convert this into a juicebox file.
+This worked and now has led to two additional problems. One; I don't know how to go back and convert this into a juicebox file.
 
 For now I created synteny.sh to try and align the fasta file with the ncbi file and keep getting this error: 
 
@@ -133,5 +133,15 @@ For now I created synteny.sh to try and align the fasta file with the ncbi file 
   what():  Unsupported format
 /var/spool/slurm/spool/job4464227/slurm_script: line 27: 3591110 Aborted                 (core dumped) nucmer -p ${PREFIX} LVG_nucmer_ready_wrapped.fasta $NCBI_DATA`
 
-Turns out the NCBI file had been overwritten somehow 👍. I tried a synteny_mm as well using minimap hence the additional file. I think that my syteny.sh is overwriting things in the original file so I may need to go back and rewrite everything later. It's gonna take about 3-4 hours to run the synteny program so I will wait till tomorrow to interpret.
+Turns out the NCBI file had been overwritten somehow 👍. I tried a synteny_mm as well using minimap hence the additional file. I think that my syteny.sh is overwriting things in the original file so I may need to go back and rewrite everything later. It's gonna take about 3-4 hours to run the synteny program so I will wait till tomorrow to interpret. See the new syteny tab for graphs.
 
+## 10/7/2025
+
+I split the clean genome shell script into 4 different ones that focuses on splitting the files into their own file for each genome. This took forever as I kept messing up the file paths but eventually got everything together.
+
+## 10/8/2025
+I'm now going to manually go in and edit each of the 4 files as well as update synteny.sh to not overwrite the file. I first edited my chromosome order file to just take one input when running the script (the prefix for the files). I manually went in and edited each chr.lengths, mt.lengths, and unpl.lengths file. Then I ran each chr_order shell file: I.E. `sbatch chr_order_final.sh LVG_p_noec`. Next I rewrote the bedtools script to take just a prefix. So for example, running `sbatch bedtools-getfasta.sh LVG_p_noec` will produce the fasta file. 
+
+Synteny.sh was rewritten to take the prefix and move files into a subfolder called dot, which is called as so: `sbatch synteny.sh LVG_p_noec`. Finally, I made LVG_SVG_synteny.sh that takes two inputs to compare SVG vs LVG. This runs as `LVG_SVG_synteny.sh LVG_p_noec SVG_p_noec`.
+
+I will process the graphs in the morning. 
