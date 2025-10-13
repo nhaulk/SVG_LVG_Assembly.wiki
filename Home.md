@@ -145,3 +145,9 @@ I'm now going to manually go in and edit each of the 4 files as well as update s
 Synteny.sh was rewritten to take the prefix and move files into a subfolder called dot, which is called as so: `sbatch synteny.sh LVG_p_noec`. Finally, I made LVG_SVG_synteny.sh that takes two inputs to compare SVG vs LVG. This runs as `LVG_SVG_synteny.sh LVG_p_noec SVG_p_noec`.
 
 I will process the graphs in the morning. 
+
+10/13/2025
+
+Today was a bust. I spent 4 hours trying to set up an ideogram like seen in https://academic.oup.com/g3journal/article/13/8/jkad119/7198308#413066928. and just ran into the same error that the table could not be made regardless of what I did. See the 6 commits i made today to see what was happening. I'm giving up on this now and I'm just going to annotate differences in the dot plots. I don't even know if my genomes are correct at this point and I don't really have a way to confirm it either which is frustrating. The files themselves seem fine at the surface level, but I the dot plots look odd enough that something may be causing issues and I really don't know enough about this to explain one way or the other. At this point, I don't even know if I'm removing the right chromosomes from my bed files at this point. 
+
+In the meantime I've at least cleaned up the dot graphs and reformatted the NCBI file to show 'chromosome 1, 2, ....". I also fixed the dot plot with the incorrect axis and at least added horizontal lines to the dot graphs.
