@@ -104,7 +104,8 @@ After talking with Sheina, she provided the code to arrange the bed files. I use
 
 cat $OUTPUTDIR/${PREFIX}_unpl.lengths | sort -k2,2 -nr | awk -v OFS='\t' 'BEGIN{sum=0}{sum+=1}{print $1, "0", $2, $1 " [organism = Diachasmimorpha longicaudata][isolate = KC_UGA_2023]"}' >$OUTPUTDIR/${PREFIX}_unpl.bed
 
-cat $OUTPUTDIR/${PREFIX}_mt.length | awk -v OFS='\t' 'BEGIN{sum=0}{sum+=1}{print $1, "0", $2, "Mitochondria [organism = Diachasmimorpha longicaudata][isolate = KC_UGA_2023][location = mitochondrion][topology = circular][completeness = complete]"}' >$OUTPUTDIR/${PREFIX}_m$`
+cat $OUTPUTDIR/${PREFIX}_mt.length | awk -v OFS='\t' 'BEGIN{sum=0}{sum+=1}{print $1, "0", $2, "Mitochondria [organism = Diachasmimorpha longicaudata][isolate = KC_UGA_2023][location = mitochondrion][topology = circular][completeness = complete]"}' >$OUTPUTDIR/${PREFIX}_m$
+`
 
 to organize and rename the chromosomes. 
 
@@ -151,3 +152,12 @@ I will process the graphs in the morning.
 Today was a bust. I spent 4 hours trying to set up an ideogram like seen in https://academic.oup.com/g3journal/article/13/8/jkad119/7198308#413066928. and just ran into the same error that the table could not be made regardless of what I did (Error in ideogram(karyotype = ref_kary, synteny = syn) : object 'temp_table' not found). See the 6 commits i made today to see what was happening. I'm giving up on this now and I'm just going to annotate differences in the dot plots. I don't even know if my genomes are correct at this point and I don't really have a way to confirm it either which is frustrating. The files themselves seem fine at the surface level, but I the dot plots look odd enough that something may be causing issues and I really don't know enough about this to explain one way or the other. At this point, I don't even know if I'm removing the right chromosomes from my bed files at this point. 
 
 In the meantime I've at least cleaned up the dot graphs and reformatted the NCBI file to show 'chromosome 1, 2, ....". I also fixed the dot plot with the incorrect axis and at least added horizontal lines to the dot graphs.
+
+## 10/14/2025
+
+
+I reran all the dot plots and produced this beast 
+
+<img width="600" height="300" alt="Screenshot 2025-10-14 at 2 11 09 PM" src="https://github.com/user-attachments/assets/5463a2c8-f4f0-43d5-bb2f-7568dba8bd01" />
+
+I think when i renamed my chromosomes in the ncbi file, it added a space where it shouldn't I'm going in and fixing this now. Additionally, LVG purged didn't correct as it should so I'm going to rerunthis from scratch to ensure the ctg and chromosomes are labeled correctly 
