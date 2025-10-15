@@ -6,7 +6,7 @@ Synteny for clean LVG p_noec:
 
 Synteny for clean LVG purged_noec:
 
-
+<img width="1278" height="702" alt="image" src="https://github.com/user-attachments/assets/4e25ea3a-318f-4c06-9b16-41f478261e7c" />
 
 Synteny for clean SVG p_noec:
 
@@ -22,5 +22,4 @@ Synteny for clean LVG p_noec vs SVG p_noec:
 
 Synteny for clean LVG purged_noec vs SVG purged_noec:
 
-
-
+<img width="1281" height="707" alt="image" src="https://github.com/user-attachments/assets/58548b5c-61cd-4d1d-9d2b-46110b30f02e" />
