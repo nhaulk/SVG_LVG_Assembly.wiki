@@ -18,8 +18,8 @@ Synteny for clean SVG purged_noec:
 
 Synteny for clean LVG p_noec vs SVG p_noec:
 
-<img width="1291" height="666" alt="Screenshot 2025-10-14 at 5 36 20 PM" src="https://github.com/user-attachments/assets/4d5ee047-872a-40b5-b2ef-0492e4b1ab51" />
+<img width="1280" height="692" alt="Screenshot 2025-10-16 at 10 44 40 AM" src="https://github.com/user-attachments/assets/892b1538-dbfd-4ed7-9ba4-fa879c19bdd8" />
 
 Synteny for clean LVG purged_noec vs SVG purged_noec:
 
-<img width="1281" height="707" alt="image" src="https://github.com/user-attachments/assets/58548b5c-61cd-4d1d-9d2b-46110b30f02e" />
+<img width="1299" height="702" alt="Screenshot 2025-10-16 at 10 43 48 AM" src="https://github.com/user-attachments/assets/b4bf8be4-24cf-476a-8f6b-b1ba315aa8b7" />
