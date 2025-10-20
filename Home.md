@@ -160,4 +160,14 @@ I reran all the dot plots and produced this beast
 
 <img width="600" height="300" alt="Screenshot 2025-10-14 at 2 11 09 PM" src="https://github.com/user-attachments/assets/5463a2c8-f4f0-43d5-bb2f-7568dba8bd01" />
 
-I think when i renamed my chromosomes in the ncbi file, it added a space where it shouldn't I'm going in and fixing this now. Additionally, LVG purged didn't correct as it should so I'm going to rerunthis from scratch to ensure the ctg and chromosomes are labeled correctly 
+I think when i renamed my chromosomes in the ncbi file, it added a space where it shouldn't I'm going in and fixing this now. Additionally, LVG purged didn't correct as it should so I'm going to rerunthis from scratch to ensure the ctg and chromosomes are labeled correctly.
+
+## 10/20/2025
+
+I'm retrying ragtag to see if it gives some sort of indication that thinks were scaffolded wrong when we sort by size. Just to start, we'll see what LVg_p does and how it compare. I went in and just manually added the file paths so all there is to do is:
+
+`sbatch ragtag.sh`
+
+Which will probably last until the evening.
+
+
