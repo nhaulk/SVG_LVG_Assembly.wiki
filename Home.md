@@ -230,3 +230,8 @@ However, I can at least see why chromosome 20 isn't matching well
 <img width="478" height="442" alt="image" src="https://github.com/user-attachments/assets/7e4a760c-8519-4e33-82e4-ade43f50fc09" />
 
 Hopefully the SVG vs LVG graphs generate correctly overnight and I can paste them tomorrow 
+
+## 10/23/2025
+
+Ran the code overnight and got this error: `/var/spool/slurm/spool/job4564795/slurm_script: line 39: python: command not found`. I wasn't running my graphs in a conda environment with python, hence the error ;-;. Which is weird, I swear this is the env I always run the synteny stuff from, hence its name "synteny_env" I've removed the dead env and now am rerunning the comparison this morning on my genome_assembly env. 
+
