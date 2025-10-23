@@ -192,24 +192,27 @@ SVG_p:
 
 The two comparison graphs didn't correctly run for whatever reason so I'm rerunning those before bed. It's hard to confirm them also because everything has been renamed and I cant easily convert everything back into juicebox. Therefore I'm going to compare the original output before editing to see what they look like. 
 
-LVG Contig 14:
+### LVG Contig 14:
 
 <img width="819" height="478" alt="image" src="https://github.com/user-attachments/assets/6fc51288-a872-4e87-9288-2884d92103e3" />
 
 
-SVG Chromosome 17: 
+### SVG Chromosome 17: 
 
-<img width="964" height="599" alt="image" src="https://github.com/user-attachments/assets/934247ed-b3d8-4611-bada-9b2b4317098d" />
+<img width="979" height="438" alt="image" src="https://github.com/user-attachments/assets/b630fa94-cd73-47d4-bb7e-c2df2c61d1f3" />
+
+<img width="821" height="791" alt="image" src="https://github.com/user-attachments/assets/384e62f2-7953-4528-87a5-2e157c242e0e" />
+
 
 
 The same thing seems to be true for the other set of fragments:
 
-LVG_p_ctg 15:
+### LVG_p_ctg 15:
 
 <img width="751" height="453" alt="image" src="https://github.com/user-attachments/assets/c2429472-e790-4196-b733-b6f45fe1dc64" />
 
 
-SVG_p_Chromosome 18:
+### SVG_p_Chromosome 18:
 
 <img width="739" height="737" alt="image" src="https://github.com/user-attachments/assets/36de33c0-9599-4e91-9223-0065d6c6098f" />
 
