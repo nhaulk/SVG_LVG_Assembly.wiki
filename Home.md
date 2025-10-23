@@ -218,3 +218,15 @@ The same thing seems to be true for the other set of fragments:
 
 
 I'm not really sure how to interpret this or if I'm even grabbing the right chromosomes. There doesn't seem to be any obvious inversions I'm seeing here.
+
+However, I can at least see why chromosome 20 isn't matching well
+
+### SVG_p_chromosome 20:
+
+<img width="1195" height="570" alt="image" src="https://github.com/user-attachments/assets/2a9f4a9e-0161-4dc4-8880-a539a9f7ffef" />
+
+### LVG_p_chromsome 20: 
+
+<img width="478" height="442" alt="image" src="https://github.com/user-attachments/assets/7e4a760c-8519-4e33-82e4-ade43f50fc09" />
+
+Hopefully the SVG vs LVG graphs generate correctly overnight and I can paste them tomorrow 
