@@ -170,4 +170,24 @@ I'm retrying ragtag to see if it gives some sort of indication that thinks were 
 
 Which will probably last until the evening.
 
+10/21/2025
 
+Ragtag worked and the alignments look so much better for these genomes:
+
+LVG_purged:
+
+<img width="1284" height="713" alt="image" src="https://github.com/user-attachments/assets/8592c741-c04f-45f0-8b9a-71d56b9f910d" />
+
+LVG_p:
+
+<img width="1289" height="711" alt="image" src="https://github.com/user-attachments/assets/73fda3ea-04d2-4f13-8f09-8e1840c44ef8" />
+
+SVG_purged:
+
+<img width="1295" height="716" alt="image" src="https://github.com/user-attachments/assets/68d97d51-b14f-4295-813d-7c8e7ef7d81e" />
+
+SVG_p:
+
+<img width="1306" height="734" alt="image" src="https://github.com/user-attachments/assets/eec82761-7cd7-4a16-b78b-782555e727e5" />
+
+The two comparison graphs didn't correctly run for whatever reason. 
