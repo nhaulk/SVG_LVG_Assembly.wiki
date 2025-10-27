@@ -235,3 +235,13 @@ Hopefully the SVG vs LVG graphs generate correctly overnight and I can paste the
 
 Ran the code overnight and got this error: `/var/spool/slurm/spool/job4564795/slurm_script: line 39: python: command not found`. I wasn't running my graphs in a conda environment with python, hence the error ;-;. Which is weird, I swear this is the env I always run the synteny stuff from, hence its name "synteny_env" I've removed the dead env and now am rerunning the comparison this morning on my genome_assembly env. 
 
+## 10/27/2025
+
+I did indeed not have the right chromsoomes. Changing the SVG chromosome I though was 18 did not change anything and instead changed a separate chromsome:
+
+<img width="156" height="87" alt="Screenshot 2025-10-27 at 12 56 56 PM" src="https://github.com/user-attachments/assets/d8df2317-4dd5-4866-a696-ee285abf1115" />
+<img width="64" height="47" alt="Screenshot 2025-10-27 at 12 57 03 PM" src="https://github.com/user-attachments/assets/a59ce529-adea-487c-a733-ac217d20bb22" />
+
+I'm gonna go back through and see if there's a way I messed the counting up. Otherwise I'm gonna have to figure out a way to compare these two. 
+
+
