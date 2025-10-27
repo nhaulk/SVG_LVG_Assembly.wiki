@@ -237,11 +237,38 @@ Ran the code overnight and got this error: `/var/spool/slurm/spool/job4564795/sl
 
 ## 10/27/2025
 
-I did indeed not have the right chromsoomes. Changing the SVG chromosome I though was 18 did not change anything and instead changed a separate chromsome:
+I did indeed not have the right chromsoomes. Changing the SVG chromosome I though was 18 did not change anything and instead changed a separate chromsome (edited jb graph on left):
 
 <img width="156" height="87" alt="Screenshot 2025-10-27 at 12 56 56 PM" src="https://github.com/user-attachments/assets/d8df2317-4dd5-4866-a696-ee285abf1115" />
 <img width="64" height="47" alt="Screenshot 2025-10-27 at 12 57 03 PM" src="https://github.com/user-attachments/assets/a59ce529-adea-487c-a733-ac217d20bb22" />
 
 I'm gonna go back through and see if there's a way I messed the counting up. Otherwise I'm gonna have to figure out a way to compare these two. 
+
+Trying new things, i edited chromosome 17 (scaffold 14) of SVG_p from this:
+
+<img width="681" height="663" alt="Screenshot 2025-10-27 at 3 05 34 PM" src="https://github.com/user-attachments/assets/ef055ba7-de2c-40c1-b90a-64c9f03bc7a5" />
+
+to this:
+
+<img width="704" height="666" alt="Screenshot 2025-10-27 at 2 59 42 PM" src="https://github.com/user-attachments/assets/d7d85893-63c7-491b-98fe-32acc539c865" />
+
+Which produced this change. The only difference being that changing the orientations just moved the two end pieces. The dot plot suggests I should rotate these two points but Juicebox has alot better contacts if I don't:
+
+<img width="624" height="601" alt="Screenshot 2025-10-27 at 4 13 24 PM" src="https://github.com/user-attachments/assets/23677997-a99c-4cc0-a7ad-d4f7c6cccc2b" />
+
+I'm going to rerun the dot plot to prove this is the change. Regardless 
+
+I also redited 18 on the same file i changed 17 to see if that led to any additional change from this:
+
+<img width="640" height="616" alt="Screenshot 2025-10-27 at 3 06 20 PM" src="https://github.com/user-attachments/assets/9d45040e-f13c-42aa-adfb-af441e34eb83" />
+
+to this:
+
+<img width="494" height="489" alt="Screenshot 2025-10-27 at 3 06 42 PM" src="https://github.com/user-attachments/assets/f931d20f-d055-4116-8772-fcffc2b4133e" />
+
+Which i do not expect to have much change. This was very similar to the original change made. This produced the dot graph which semingly has no difference from the previous other than the change of a few repeat sequences:
+
+<img width="1301" height="702" alt="image" src="https://github.com/user-attachments/assets/f6d8dead-90a9-4076-9469-bcda8d81d1aa" />
+
 
 
