@@ -252,7 +252,12 @@ to this:
 
 <img width="704" height="666" alt="Screenshot 2025-10-27 at 2 59 42 PM" src="https://github.com/user-attachments/assets/d7d85893-63c7-491b-98fe-32acc539c865" />
 
-Which produced this change. The only difference being that changing the orientations just moved the two end pieces. The dot plot suggests I should rotate these two points but Juicebox has alot better contacts if I don't:
+Which produced this change:
+
+<img width="134" height="129" alt="image" src="https://github.com/user-attachments/assets/609a6fe4-f14b-4543-9e54-b6d5ef5f4fc7" />
+
+
+The only difference being that changing the orientations just moved the two end pieces. The dot plot suggests I should rotate these two points but Juicebox has alot better contacts if I don't:
 
 <img width="624" height="601" alt="Screenshot 2025-10-27 at 4 13 24 PM" src="https://github.com/user-attachments/assets/23677997-a99c-4cc0-a7ad-d4f7c6cccc2b" />
 
@@ -266,9 +271,13 @@ to this:
 
 <img width="494" height="489" alt="Screenshot 2025-10-27 at 3 06 42 PM" src="https://github.com/user-attachments/assets/f931d20f-d055-4116-8772-fcffc2b4133e" />
 
-Which i do not expect to have much change. This was very similar to the original change made. This produced the dot graph which semingly has no difference from the previous other than the change of a few repeat sequences:
+Which i do not expect to have much change. This was very similar to the original change made. This produced the dot graph which seemingly has no difference from the previous other than the change of a few repeat sequences:
 
-<img width="1301" height="702" alt="image" src="https://github.com/user-attachments/assets/f6d8dead-90a9-4076-9469-bcda8d81d1aa" />
+<img width="206" height="176" alt="Screenshot 2025-10-28 at 4 03 19 PM" src="https://github.com/user-attachments/assets/2d1bfa70-fbe4-4839-a0a7-8a56775c9b5f" />
+
+Finally I tried rotating those two end pieces and got this:
+
+<img width="134" height="129" alt="image" src="https://github.com/user-attachments/assets/c1ef41e5-6ed8-46dc-bb68-65f86f7d7f0a" />
 
 
 
