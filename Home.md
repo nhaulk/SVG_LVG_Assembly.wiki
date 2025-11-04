@@ -335,10 +335,40 @@ This produced a dot graph like this:
 
 <img width="1296" height="693" alt="Screenshot 2025-11-04 at 11 58 15 AM" src="https://github.com/user-attachments/assets/ec598b1d-5c7d-44dd-b4f8-562faa9b84d1" />
 
+## Test 9 
+
+I seem to have fixed ctg 22 but now I need to figure out why the others aren't fixed. To start, looking at 17, I rotated the top part of the main chromosome and the unattached bit as well (but not the bottom!) to make this:
+
+<img width="647" height="641" alt="Screenshot 2025-11-04 at 12 41 25 PM" src="https://github.com/user-attachments/assets/815385a5-ce88-4d76-9a80-ed75c5c5bdd6" />
+
+Additionally, I rotated the top two parts of 18 to now make this chromosome (so I didn't touch the body of it):
+
+<img width="571" height="565" alt="Screenshot 2025-11-04 at 12 43 01 PM" src="https://github.com/user-attachments/assets/3d39dce6-96e4-48f7-9810-2b8d53b5be8a" />
+
+Chromosome 17:
+
+<img width="575" height="574" alt="image" src="https://github.com/user-attachments/assets/9ecb6434-8d44-43b5-85f2-3d12bfe79bc8" />
+
+
+Chromsome 18:
+<img width="1302" height="692" alt="Screenshot 2025-11-04 at 1 42 51 PM" src="https://github.com/user-attachments/assets/96427e5c-9424-4c75-b818-08d45dabb418" />
+
+## Test 10:
+
+I've changed chromosome 18's body back to the original, except I've kept the very end piece rotated to see what happens:
+
+<img width="575" height="574" alt="image" src="https://github.com/user-attachments/assets/b716dba5-b19c-4a44-9901-2b31d4e984e9" />
+
+Fro chromosome 17, I did the same only rotating the very tips (I kept the big chunk rotated though).
+
+This produced this dot graph for chromosome 17:
+
+<img width="1285" height="691" alt="Screenshot 2025-11-04 at 3 53 23 PM" src="https://github.com/user-attachments/assets/1f9ad578-b767-418c-8174-138c60b46d55" />
+
+And this for Chromosome 18:
+
+<img width="1290" height="687" alt="Screenshot 2025-11-04 at 3 53 38 PM" src="https://github.com/user-attachments/assets/546d92f7-dbc0-4163-b7e5-da6c75a87eab" />
 
 ### Non juicebox related tests for today
 
 Since this code takes a couple hours to run, I'm also going to try and compare chromosome 20 with minimap as we talked about.
-
-
-
