@@ -279,5 +279,66 @@ Finally I tried rotating those two end pieces and got this:
 
 <img width="134" height="129" alt="image" src="https://github.com/user-attachments/assets/c1ef41e5-6ed8-46dc-bb68-65f86f7d7f0a" />
 
+## 11/4/2025
+
+Time to rotate more chromosomes in juicebox! This time around I'll be continuing to try and figure out why things are weird. I'm going to start with rerotating Chromosomes and trying to see why we're seeing those weird inversions. All of these juicebox conversions are done with genome_final_jbtest.sh and manually editing the numbers after "test".
+
+For reference, here's the **ORIGINAL DOT PLOT** comparing SVG_p with the NCBI graph:
+
+<img width="406" height="289" alt="image" src="https://github.com/user-attachments/assets/b35dd06a-9890-45e5-be39-1b3800d84580" />
+
+### Test 6: 
+
+Continuing on with the test format I did last week, we start with 6. I'm going to start with the **UNEDITED CHROMOSOME 17**, pictured here:
+
+<img width="664" height="650" alt="Screenshot 2025-11-04 at 9 54 49 AM" src="https://github.com/user-attachments/assets/f4bbeab5-ec4f-4452-9241-99a695b6ee4f" />
+
+I then rotated just the two end pieces of the main body to produce this **EDITED CHROMOSOME 17**:
+
+<img width="653" height="641" alt="Screenshot 2025-11-04 at 10 01 07 AM" src="https://github.com/user-attachments/assets/3e690ed6-18c7-4e53-9697-b249dc62ed76" />
+
+I uploaded this as test 6.
+
+This produced this dot plot:
+
+<img width="1284" height="685" alt="Screenshot 2025-11-04 at 11 56 50 AM" src="https://github.com/user-attachments/assets/da397590-f531-4413-87f2-ff87f9e1be5d" />
+
+
+### Test 7:
+Now we're going to investigate the long green bar from contig 22 on the dot graph using the same file I edited for test 6. The juicebox graph for ctg 22 (chromosome 14) looks like this: 
+
+<img width="719" height="721" alt="Screenshot 2025-11-04 at 10 06 26 AM" src="https://github.com/user-attachments/assets/0e0f171c-1d01-4c0d-b67a-124e7b98f1d9" />
+
+I then edited the chromosome to this to see if that changed anything (I just rotated the top chunk).
+
+<img width="712" height="722" alt="Screenshot 2025-11-04 at 10 09 13 AM" src="https://github.com/user-attachments/assets/9e82d075-b536-4318-ae8c-7e4c53dca419" />
+
+The dot plot looks like this:
+
+<img width="1293" height="653" alt="Screenshot 2025-11-04 at 11 57 44 AM" src="https://github.com/user-attachments/assets/e5edd421-8404-430a-bfcf-338de07942c8" />
+
+
+
+### Test 8: 
+
+Last test for submitting is trying to edit chromosome 18 to fix the inversions as well.
+
+The original chromosome 18 looks like this:
+
+<img width="587" height="585" alt="Screenshot 2025-11-04 at 10 17 19 AM" src="https://github.com/user-attachments/assets/66d84ccb-c77c-4d24-adad-af9d0194b93e" />
+
+And Rotated both ends of the main body to look like this:
+
+<img width="573" height="580" alt="Screenshot 2025-11-04 at 10 18 07 AM" src="https://github.com/user-attachments/assets/c7adf8fe-3e5c-4add-a90b-1ed002fca298" />
+
+This produced a dot graph like this:
+
+<img width="1296" height="693" alt="Screenshot 2025-11-04 at 11 58 15 AM" src="https://github.com/user-attachments/assets/ec598b1d-5c7d-44dd-b4f8-562faa9b84d1" />
+
+
+### Non juicebox related tests for today
+
+Since this code takes a couple hours to run, I'm also going to try and compare chromosome 20 with minimap as we talked about.
+
 
 
