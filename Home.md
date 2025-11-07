@@ -369,6 +369,44 @@ And this for Chromosome 18:
 
 <img width="1290" height="687" alt="Screenshot 2025-11-04 at 3 53 38 PM" src="https://github.com/user-attachments/assets/546d92f7-dbc0-4163-b7e5-da6c75a87eab" />
 
-### Non juicebox related tests for today
+## 11/7/2025
 
-Since this code takes a couple hours to run, I'm also going to try and compare chromosome 20 with minimap as we talked about.
+I'm also going to try and compare chromosome 20 with minimap as we talked about. Directly comparing chromosome 20 to chromosome 20 with minimap has no actual contacts
+
+`
+GENOME1="/lustre/isaac24/proj/UTK0312/nathaniel.haulk/projects/Dlongi_genomes/LVG_p_noec_Clean_Genome/LVG_p_noec.fasta"
+GENOME2="/lustre/isaac24/proj/UTK0312/nathaniel.haulk/projects/Dlongi_genomes/SVG_p_noec_Clean_Genome/SVG_p_noec.fasta"
+CHR="chr20"
+
+samtools faidx "$GENOME1" "$CHR" > LVG_chr20.fasta
+samtools faidx "$GENOME2" "$CHR" > SVG_chr20.fasta
+
+minimap2 -t 8 -cx asm5 LVG_chr20.fasta SVG_chr20.fasta > chr20_LVGvSVG.paf
+`
+
+I then did the same thing but only comparing the LVG chromosome 20 to the entirety of the SVG genome. No contacts ;-;
+
+So finally I compared the SVG chr 20 to LVG's entire genome and got this error:
+
+`Error: unable to open file or unable to determine types for file scaffold20_in_SVG_regions.txt`
+
+which means it's not finding any contacts in my paf file (see 20_test.sh for the full code).
+
+I'm Blasting this now to compare the chr 20 from SVG to all of LVG for potential hits. 
+
+`
+# Extract the target scaffold (query)
+samtools faidx "$GENOME2" "$CHR" > "$OUTDIR/${CHR}_SVG.fasta"
+
+# Build BLAST databases
+makeblastdb -in "$GENOME1" -dbtype nucl -out "$OUTDIR/LVG_db"
+
+# Run BLAST
+blastn -query "$OUTDIR/${CHR}_SVG.fasta" \
+       -db "$OUTDIR/LVG_db" \
+       -out "$OUTDIR/${CHR}_in_LVG.tsv" \
+       -evalue 1e-10 \
+       -outfmt 6 \
+       -num_threads 8
+`
+
