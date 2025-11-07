@@ -394,19 +394,22 @@ which means it's not finding any contacts in my paf file (see 20_test.sh for the
 
 I'm Blasting this now to compare the chr 20 from SVG to all of LVG for potential hits. 
 
-`
-# Extract the target scaffold (query)
-samtools faidx "$GENOME2" "$CHR" > "$OUTDIR/${CHR}_SVG.fasta"
 
-# Build BLAST databases
-makeblastdb -in "$GENOME1" -dbtype nucl -out "$OUTDIR/LVG_db"
+`# Extract the target scaffold (query)`
 
-# Run BLAST
-blastn -query "$OUTDIR/${CHR}_SVG.fasta" \
-       -db "$OUTDIR/LVG_db" \
-       -out "$OUTDIR/${CHR}_in_LVG.tsv" \
-       -evalue 1e-10 \
-       -outfmt 6 \
-       -num_threads 8
-`
+`samtools faidx "$GENOME2" "$CHR" > "$OUTDIR/${CHR}_SVG.fasta"`
+
+`# Build BLAST databases`
+
+`makeblastdb -in "$GENOME1" -dbtype nucl -out "$OUTDIR/LVG_db"`
+
+`# Run BLAST`
+
+`blastn -query "$OUTDIR/${CHR}_SVG.fasta" \`
+       `-db "$OUTDIR/LVG_db" \`
+       `-out "$OUTDIR/${CHR}_in_LVG.tsv" \`
+       `-evalue 1e-10 \`
+       `-outfmt 6 \`
+       `-num_threads 8`
+
 
