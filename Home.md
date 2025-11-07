@@ -409,4 +409,15 @@ I'm Blasting this now to compare the chr 20 from SVG to all of LVG for potential
        `-outfmt 6 \`
        `-num_threads 8`
 
+### NCBI Juicebox vs SVG
 
+Adding a bunch of pictures is going to dirty things so I'm going just to stick to the main findings. Kelsey trashed several bits I think we include in our genome. Additionally, the only real difference I can find is a small inversion:
+
+<img width="717" height="538" alt="Screenshot 2025-11-07 at 3 09 56 PM" src="https://github.com/user-attachments/assets/d83b790f-a4c5-4255-b520-af63defec305" />
+
+Kelsey's chromosome:
+<img width="749" height="735" alt="Screenshot 2025-11-07 at 3 19 28 PM" src="https://github.com/user-attachments/assets/d9fa6106-0a97-4cb2-a894-74bbb0a647ea" />
+
+Mine:
+
+<img width="739" height="735" alt="Screenshot 2025-11-07 at 3 20 05 PM" src="https://github.com/user-attachments/assets/54c1527c-ab62-4c7b-a156-fb731b698521" />
