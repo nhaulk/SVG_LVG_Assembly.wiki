@@ -335,7 +335,7 @@ This produced a dot graph like this:
 
 <img width="1296" height="693" alt="Screenshot 2025-11-04 at 11 58 15 AM" src="https://github.com/user-attachments/assets/ec598b1d-5c7d-44dd-b4f8-562faa9b84d1" />
 
-## Test 9 
+### Test 9 
 
 I seem to have fixed ctg 22 but now I need to figure out why the others aren't fixed. To start, looking at 17, I rotated the top part of the main chromosome and the unattached bit as well (but not the bottom!) to make this:
 
@@ -350,7 +350,7 @@ Additionally, I rotated the top two parts of 18 to now make this chromosome (so 
 Dot:
 <img width="1302" height="692" alt="Screenshot 2025-11-04 at 1 42 51 PM" src="https://github.com/user-attachments/assets/96427e5c-9424-4c75-b818-08d45dabb418" />
 
-## Test 10:
+### Test 10:
 
 I've changed chromosome 18's body back to the original, except I've kept the very end piece rotated to see what happens:
 
