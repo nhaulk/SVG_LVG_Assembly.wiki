@@ -341,16 +341,13 @@ I seem to have fixed ctg 22 but now I need to figure out why the others aren't f
 
 <img width="647" height="641" alt="Screenshot 2025-11-04 at 12 41 25 PM" src="https://github.com/user-attachments/assets/815385a5-ce88-4d76-9a80-ed75c5c5bdd6" />
 
+No change on dot...
+
 Additionally, I rotated the top two parts of 18 to now make this chromosome (so I didn't touch the body of it):
 
 <img width="571" height="565" alt="Screenshot 2025-11-04 at 12 43 01 PM" src="https://github.com/user-attachments/assets/3d39dce6-96e4-48f7-9810-2b8d53b5be8a" />
 
-Chromosome 17:
-
-<img width="575" height="574" alt="image" src="https://github.com/user-attachments/assets/9ecb6434-8d44-43b5-85f2-3d12bfe79bc8" />
-
-
-Chromsome 18:
+Dot:
 <img width="1302" height="692" alt="Screenshot 2025-11-04 at 1 42 51 PM" src="https://github.com/user-attachments/assets/96427e5c-9424-4c75-b818-08d45dabb418" />
 
 ## Test 10:
