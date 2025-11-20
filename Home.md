@@ -421,3 +421,78 @@ Kelsey's chromosome:
 Mine:
 
 <img width="739" height="735" alt="Screenshot 2025-11-07 at 3 20 05 PM" src="https://github.com/user-attachments/assets/54c1527c-ab62-4c7b-a156-fb731b698521" />
+
+## 11/14/2025
+
+I blasted the SVG Chromosome 20 to see what would happen. `head scaffold_20_in_LVG.tsv` produces this:
+
+scaffold_20	scaffold_2	96.112	137747	5142	182	2627329	2764936	2764087	2901758	0.0	2.245e+05
+scaffold_20	scaffold_2	96.110	137747	5143	184	2627329	2764936	2769443	2907112	0.0	2.245e+05
+scaffold_20	scaffold_2	96.106	137747	5148	184	2627329	2764936	2769128	2906797	0.0	2.245e+05
+scaffold_20	scaffold_2	96.104	137747	5150	185	2627329	2764936	2769758	2907427	0.0	2.244e+05
+scaffold_20	scaffold_2	96.104	137746	5153	182	2627329	2764936	2767238	2904907	0.0	2.244e+05
+scaffold_20	scaffold_2	96.103	137747	5152	185	2627329	2764936	2766923	2904592	0.0	2.244e+05
+scaffold_20	scaffold_2	96.101	137746	5157	181	2627329	2764936	2767868	2905537	0.0	2.244e+05
+scaffold_20	scaffold_2	96.099	137748	5158	183	2627329	2764936	2763456	2901128	0.0	2.244e+05
+scaffold_20	scaffold_2	96.099	137746	5160	183	2627329	2764936	2766608	2904277	0.0	2.244e+05
+scaffold_20	scaffold_2	96.096	137748	5161	184	2627329	2764936	2765347	2903018	0.0	2.244e+05
+
+Seeming to indicate the highest %similarity is in scaffold 2. This makes sense (I think) as scaffold 1 and 2 are going to have the highest contact rate of any chromosomes due to size most likely.
+
+running `cut -f2 scaffold_20_in_LVG.tsv | sort | uniq -c | sort -nr` confirms this. This line counts how many times each chromosome appears and sorts them numerically with the `sort -nr` command. This produces:
+
+1689779 scaffold_1
+1278067 scaffold_4
+ 795162 scaffold_5
+ 603303 scaffold_2
+ 543310 scaffold_14
+ 417437 scaffold_19
+ 366138 scaffold_28
+ 233982 scaffold_3
+ 205563 scaffold_12
+ 176179 scaffold_7
+ 169508 scaffold_16
+ 162120 scaffold_11
+ 154105 scaffold_23
+ 109903 scaffold_25
+ 103652 scaffold_21
+  61467 scaffold_6
+  58933 scaffold_38
+  51235 scaffold_20
+  40062 scaffold_10
+...
+
+Confirming it has the most hits to Chromosome 1.
+
+To account for size, I ran this:
+
+`awk '$3 >= 95 && $4 >= 5000 {`
+`>   if($9<$10){print $2"\t"$9"\t"$10}`
+`>   else{print $2"\t"$10"\t"$9}`
+`> }' scaffold_20_in_LVG.tsv |`
+`> sort -k1,1 -k2,2n |`
+`> bedtools merge -i - -d 10000 |`
+`> awk '{sum[$1]+=$3-$2} END {for (i in sum) print i, sum[i]}' |`
+`> sort -k2,2nr`
+
+Where awk filters out any lengths <95% similarity and <5000 bp. bedtools merges any overlapping intervals to remove excess hits. The total # of hits are then summarized producing this:
+
+
+scaffold_21 1223670
+scaffold_1 1016535
+scaffold_2 991393
+scaffold_3 925571
+scaffold_5 765812
+scaffold_11 625918
+scaffold_16 600825
+scaffold_28 559141
+scaffold_12 398424
+scaffold_20 390915
+scaffold_14 389409
+scaffold_23 341217
+scaffold_38 308391
+
+
+
+
+
