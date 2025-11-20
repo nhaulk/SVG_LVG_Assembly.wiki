@@ -17,16 +17,20 @@ Leading to this dot plot:
 
 # Correcting Chromosome 17
 
-All I did here was rotate the top bit to piece apart whats going on.
-
-<img width="663" height="658" alt="Screenshot 2025-11-19 at 4 15 58 PM" src="https://github.com/user-attachments/assets/09214272-f5f0-447c-b5e0-92fdfaf449cd" />
-
-
 ## Original Chromosome 17:
 
 <img width="661" height="659" alt="Screenshot 2025-11-19 at 4 08 40 PM" src="https://github.com/user-attachments/assets/5fa230eb-63ef-4743-ace8-027c1307c41f" />
 
 ## Edited Chromosome 17:
+
+<img width="803" height="797" alt="image" src="https://github.com/user-attachments/assets/e0865f71-779d-46ff-926c-79d3315941ac" />
+
+I have tried almost everything and I can not get this figured out. All i know is the top left corresponds on Juicebox corresponds to the far right contig. That being said, I'm having to significantly fragment these chromosomes and the contact map doen't seem to agree at all.
+
+<img width="663" height="658" alt="Screenshot 2025-11-19 at 4 15 58 PM" src="https://github.com/user-attachments/assets/09214272-f5f0-447c-b5e0-92fdfaf449cd" />
+
+For example, the middle bit was rotated 180 in this photo and does not seem to agree based on its contacts. Same with the top bit
+
 
 # Correcting Chromosome 18
 
