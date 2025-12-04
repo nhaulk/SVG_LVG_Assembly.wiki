@@ -492,7 +492,8 @@ scaffold_14 389409
 scaffold_23 341217
 scaffold_38 308391
 
+## 12/2/2025
 
-
+I blasted the purged version of the genomes yesrerday to further investigate chromosome 20 and got 0 results. Cool. I'm gonna rerun this as I had the sensitivity thresholds pretty high (`-perc_identity 95` and `-evalue 1e-10`) on blast. Lowering the e-value to 1e-9 may speed things up slightly. I've also moved this job onto 2 cores on the campus partition to hopefully speed it up further
 
 
