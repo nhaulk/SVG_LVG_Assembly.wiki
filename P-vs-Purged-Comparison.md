@@ -1,7 +1,6 @@
-# LVG p
+# Stats
 
-## Stats
-
+## LVG p
 
 A | C | G | T | N | IUPAC | Other | GC | GC_stdev
 -- | -- | -- | -- | -- | -- | -- | -- | --
@@ -40,9 +39,8 @@ All | 108 | 108 | 206,609,293 | 206,609,293 | 100.00%
 
 
 
-# LVG purged
+## LVG purged
 
-## Stats
 
 
 A | C | G | T | N | IUPAC | Other | GC | GC_stdev
@@ -81,9 +79,9 @@ All | 78 | 78 | 202,840,186 | 202,840,186 | 100.00%
 
 
 
-# SVG p
+## SVG p
 
-## Stats
+
 
 
 A | C | G | T | N | IUPAC | Other | GC | GC_stdev
@@ -121,10 +119,7 @@ All | 99 | 99 | 191,823,282 | 191,823,282 | 100.00%
 10 MB | 5 | 5 | 59,352,967 | 59,352,967 | 100.00%
 
 
-# SVG purged
-
-## Stats
-
+## SVG purged
 
 A | C | G | T | N | IUPAC | Other | GC | GC_stdev
 -- | -- | -- | -- | -- | -- | -- | -- | --
@@ -161,4 +156,197 @@ All | 62 | 62 | 189,842,584 | 189,842,584 | 100.00%
 5 MB | 17 | 17 | 148,495,341 | 148,495,341 | 100.00%
 10 MB | 5 | 5 | 59,352,967 | 59,352,967 | 100.00%
 
+# Genome Length
 
+
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:////Users/nhaulk/Library/Group%20Containers/UBF8T346G9.Office/TemporaryItems/msohtmlclip/clip.htm">
+<link rel=File-List
+href="file:////Users/nhaulk/Library/Group%20Containers/UBF8T346G9.Office/TemporaryItems/msohtmlclip/clip_filelist.xml">
+
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Aptos Narrow", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+-->
+
+</head>
+
+<body link="#467886" vlink="#96607D">
+
+
+Chromosome # | SVG purged | SVG p | LVG purged | LVG p | NCBI
+-- | -- | -- | -- | -- | --
+Chromosome 1 | 16967904 | 16967904 | 17523908 | 17523908 | 15008981
+Chromosome 2 | 13860825 | 13886754 | 15204729 | 15315186 | 13116906
+Chromosome 3 | 13720782 | 13720782 | 13732209 | 13732209 | 12333390
+Chromosome 4 | 13023039 | 13023039 | 12710406 | 12735798 | 11548418
+Chromosome 5 | 11081884 | 11134258 | 12278839 | 12278839 | 10900291
+Chromosome 6 | 10955088 | 10955088 | 10034773 | 10034773 | 10474245
+Chromosome 7 | 10910356 | 10910356 | 9774255 | 9774255 | 10268964
+Chromosome 8 | 10424333 | 10424333 | 9554916 | 9554916 | 8350999
+Chromosome 9 | 9436503 | 9436503 | 8089448 | 8089448 | 7963908
+Chromosome 10 | 9301767 | 9301767 | 8071170 | 8071170 | 7960686
+Chromosome 11 | 8852270 | 8852270 | 7199487 | 7199487 | 7831864
+Chromosome 12 | 8387184 | 8387184 | 7110110 | 7110110 | 7043066
+Chromosome 13 | 7392920 | 7437567 | 7088062 | 7088062 | 6921809
+Chromosome 14 | 6931319 | 6931319 | 6993538 | 7067478 | 6799847
+Chromosome 15 | 6461219 | 6461219 | 6675086 | 6960919 | 6750465
+Chromosome 16 | 5407286 | 5407286 | 6157643 | 6157643 | 6144433
+Chromosome 17 | 4231240 | 4249461 | 5339727 | 5339727 | 5833622
+Chromosome 18 | 4179664 | 4231240 | 4135883 | 4135883 | 5107467
+Chromosome 19 | 4104882 | 4104882 | 3746862 | 3746862 | 3636842
+Chromosome 20 | 4030668 | 4030668 | 3711539 | 3711539 | 2177048
+
+
+
+</body>
+
+</html>
+
+
+
+
+# Juicebox
+
+## LVG p
+
+<img width="764" height="770" alt="Screenshot 2026-01-07 at 2 35 04 PM" src="https://github.com/user-attachments/assets/3ddf890e-8a70-4677-850a-e748c67a4017" />
+
+## LVG purged
+
+<img width="858" height="866" alt="Screenshot 2026-01-07 at 2 40 13 PM" src="https://github.com/user-attachments/assets/6c0bfb0f-a1c0-4c4b-95a4-73ad54b8e16f" />
+
+## SVG p
+
+<img width="771" height="772" alt="Screenshot 2026-01-07 at 3 02 24 PM" src="https://github.com/user-attachments/assets/3bbc58f9-c0b2-4f88-aad0-1fc0ed5ba8ff" />
+
+## SVG purged
+
+<img width="870" height="875" alt="image" src="https://github.com/user-attachments/assets/9f998221-e9e7-47a8-8017-1c44a6e43639" />
+
+# Synteny
+
+## LVG p
+
+## LVG purged
+
+## SVG p
+
+## SVG purged
+
+
+
+# Chromosome 20
+
+## LVG p
+
+### Image
+<img width="319" height="317" alt="Screenshot 2026-01-07 at 3 33 59 PM" src="https://github.com/user-attachments/assets/39c428b7-9e93-4538-8331-d50371e93873" />
+
+### Busco 
+
+Raw file: [LVG_p_ctg_noec_full_table.tsv](https://github.com/user-attachments/files/24483426/LVG_p_ctg_noec_full_table.tsv)
+
+Filtered: [LVG_p_ctg_noec_full_table_filtered.tsv](https://github.com/user-attachments/files/24483572/LVG_p_ctg_noec_full_table_filtered.tsv)
+
+LVg p consists of ctg00000030.1, ctg00000031.1, and ctg00000032.1
+
+On the busco level, the
+
+### Blasted
+
+Comparison of LVG p to the SVG genome
+
+## LVG purged
+
+## Image 
+
+<img width="321" height="316" alt="Screenshot 2026-01-07 at 4 16 46 PM" src="https://github.com/user-attachments/assets/ab106508-a07e-4aaf-9f87-77e88b20cebd" />
+
+### Busco 
+
+Raw file: [LVG_primary_purged_noec_full_table.tsv](https://github.com/user-attachments/files/24483428/LVG_primary_purged_noec_full_table.tsv)
+
+Filtered list: [LVG_primary_purged_noec_full_table_filtered.tsv](https://github.com/user-attachments/files/24483588/LVG_primary_purged_noec_full_table_filtered.tsv)
+
+
+
+LVG purge also consists of ctg00000030.1, ctg00000031.1, and ctg00000032.1
+
+### Blasted
+
+
+## SVG p
+
+### Image
+
+<img width="390" height="385" alt="Screenshot 2026-01-07 at 4 35 28 PM" src="https://github.com/user-attachments/assets/6867b6f7-e1c3-4119-ba73-cc4022bc8132" />
+
+### Busco 
+
+Raw file: [SVG_p_ctg_noec_full_table.tsv](https://github.com/user-attachments/files/24483427/SVG_p_ctg_noec_full_table.tsv)
+
+Filtered List: [SVG_p_ctg_noec_full_table_filtered.tsv](https://github.com/user-attachments/files/24483592/SVG_p_ctg_noec_full_table_filtered.tsv)
+
+
+Chr 20 only consists of ctg00000029.1 here
+
+### Blasted
+
+## SVG purged
+
+### Image
+
+<img width="442" height="406" alt="Screenshot 2026-01-07 at 4 36 27 PM" src="https://github.com/user-attachments/assets/3ca29963-0f71-4723-8b54-d0ebf544eb92" />
+
+### Busco 
+
+Full list: [SVG_primary_purged_noec_full_table.tsv](https://github.com/user-attachments/files/24483429/SVG_primary_purged_noec_full_table.tsv)
+
+Filtered List: [SVG_primary_purged_noec_full_table_filtered.tsv](https://github.com/user-attachments/files/24483664/SVG_primary_purged_noec_full_table_filtered.tsv)
+
+
+Chr 20 only consists of ctg00000029.1 here
+
+### Blasted
