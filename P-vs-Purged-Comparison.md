@@ -346,7 +346,8 @@ Full list: [SVG_primary_purged_noec_full_table.tsv](https://github.com/user-atta
 
 Filtered List: [SVG_primary_purged_noec_full_table_filtered.tsv](https://github.com/user-attachments/files/24483664/SVG_primary_purged_noec_full_table_filtered.tsv)
 
-
 Chr 20 only consists of ctg00000029.1 here
+
+The only difference is Cap-specific mRNA (nucleoside-2-O-)-methyltransferase 1 is missing in SVG
 
 ### Blasted
