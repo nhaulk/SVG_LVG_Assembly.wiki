@@ -269,15 +269,34 @@ Chromosome 20 | 4030668 | 4030668 | 3711539 | 3711539 | 2177048
 
 ## LVG p
 
+<img width="1289" height="711" alt="image" src="https://github.com/user-attachments/assets/105047a5-fd68-4ab9-8658-c817402129ee" />
+
+
 ## LVG purged
+
+<img width="1284" height="713" alt="image" src="https://github.com/user-attachments/assets/eaddd54b-6811-484a-908e-af9c5ed7563e" />
+
 
 ## SVG p
 
 ## SVG purged
 
+<img width="1295" height="716" alt="image" src="https://github.com/user-attachments/assets/95dac854-ed4b-4903-9955-0e85a15f6cc6" />
+
+<img width="1293" height="713" alt="image" src="https://github.com/user-attachments/assets/72fe7428-7315-4e25-a941-cf300883fd29" />
+
+## LVG p vs SVG p
+
+<img width="1303" height="710" alt="image" src="https://github.com/user-attachments/assets/6b563723-eaaa-46c1-9427-b1fac4783255" />
+
+## LVG p vs SVG p
+
+<img width="1293" height="715" alt="image" src="https://github.com/user-attachments/assets/fd7e830c-f368-40ad-bcca-f34cecddc113" />
 
 
 # Chromosome 20
+
+
 
 ## LVG p
 
@@ -346,8 +365,8 @@ Full list: [SVG_primary_purged_noec_full_table.tsv](https://github.com/user-atta
 
 Filtered List: [SVG_primary_purged_noec_full_table_filtered.tsv](https://github.com/user-attachments/files/24483664/SVG_primary_purged_noec_full_table_filtered.tsv)
 
-Chr 20 only consists of ctg00000029.1 here
+Chr 20 only consists of ctg00000029.1 here.
 
-The only difference is Cap-specific mRNA (nucleoside-2-O-)-methyltransferase 1 is missing in SVG
+The only difference is Cap-specific mRNA (nucleoside-2-O-)-methyltransferase 1 is missing in SVG p and SVG purged. Other than that, everything else matches. This ortholog is listed as being a duplicate in LVG and is absent in the SVG busco reports.
 
 ### Blasted
