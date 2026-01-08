@@ -317,6 +317,19 @@ On the busco level, the
 
 Comparison of LVG p to the SVG genome
 
+```
+scaffold_21 1223670
+scaffold_1 1016535
+scaffold_2 991393
+scaffold_3 925571
+scaffold_5 765812
+scaffold_11 625918
+scaffold_16 600825
+scaffold_28 559141
+scaffold_12 398424
+scaffold_20 390915
+```
+
 ## LVG purged
 
 ## Image 
@@ -334,6 +347,28 @@ Filtered list: [LVG_primary_purged_noec_full_table_filtered.tsv](https://github.
 LVG purge also consists of ctg00000030.1, ctg00000031.1, and ctg00000032.1
 
 ### Blasted
+
+```
+
+scaffold_21 1223670
+scaffold_1 1016535
+scaffold_2 991393
+scaffold_3 925571
+scaffold_5 765812
+scaffold_11 625918
+scaffold_16 600825
+scaffold_28 559141
+scaffold_12 398424
+scaffold_20 390915
+
+```
+SVG Chr 21:
+
+<img width="165" height="159" alt="Screenshot 2026-01-08 at 10 51 05 AM" src="https://github.com/user-attachments/assets/66440b0f-2222-44a6-9a39-a041ca98e091" />
+
+LVG Chr 21
+<img width="135" height="131" alt="Screenshot 2026-01-08 at 10 55 37 AM" src="https://github.com/user-attachments/assets/176877d4-5e3d-4d22-a917-c614c4a1f8d0" />
+
 
 
 ## SVG p
@@ -370,3 +405,21 @@ Chr 20 only consists of ctg00000029.1 here.
 The only difference is Cap-specific mRNA (nucleoside-2-O-)-methyltransferase 1 is missing in SVG p and SVG purged. Other than that, everything else matches. This ortholog is listed as being a duplicate in LVG and is absent in the SVG busco reports.
 
 ### Blasted
+
+Comparing LVG Chr 20 to SVG leads to this number of similar hits (accounting for repeats and overlapping sequences):
+
+```
+scaffold_12 2041268
+scaffold_2 1767558
+scaffold_5 1471431
+scaffold_6 1201919
+scaffold_20 911553
+scaffold_23 857679
+scaffold_10 849447
+scaffold_4 703036
+scaffold_21 664305
+scaffold_25 659156
+scaffold_13 581477
+scaffold_26 289110
+scaffold_22 249228
+```
