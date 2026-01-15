@@ -528,3 +528,9 @@ SVG_p:
 <img width="1306" height="734" alt="image" src="https://github.com/user-attachments/assets/eec82761-7cd7-4a16-b78b-782555e727e5" />
 
 I'm ragtagging LVG in reference to SVG to see if I get any compariosn. I doubt it since they aren't super similar but maybe this will give us more insight. 
+
+## 1/15/2026
+[LVG_purged_sorted.tsv](https://github.com/user-attachments/files/24647421/LVG_purged_sorted.tsv)
+
+
+[SVG_purged_sorted.tsv](https://github.com/user-attachments/files/24647426/SVG_purged_sorted.tsv)
