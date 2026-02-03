@@ -496,7 +496,7 @@ scaffold_38 308391
 
 I blasted the purged version of the genomes yesrerday to further investigate chromosome 20 and got 0 results. Cool. I'm gonna rerun this as I had the sensitivity thresholds pretty high (`-perc_identity 95` and `-evalue 1e-10`) on blast. Lowering the e-value to 1e-9 may speed things up slightly. I've also moved this job onto 2 cores on the campus partition to hopefully speed it up further
 
-##12/16/2025
+## 12/16/2025
 
 I ran the juicebox files through ragtag to see what we get and there isn't anything. Looking back at the non ragtagged dot plots, lvg_purged scaffold 23 had a match to SVG_purged chromosome 20. They don't really match up though:
 
@@ -534,3 +534,12 @@ I'm ragtagging LVG in reference to SVG to see if I get any compariosn. I doubt i
 
 
 [SVG_purged_sorted.tsv](https://github.com/user-attachments/files/24647426/SVG_purged_sorted.tsv)
+
+## 2/3/2026
+
+I rearranged chr20 on SVG to compare it to LVG to see what we get.
+
+<img width="468" height="475" alt="image" src="https://github.com/user-attachments/assets/0b925ab7-f699-4315-ae8d-7d3d338e907e" />
+
+
+
