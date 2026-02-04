@@ -541,5 +541,9 @@ I rearranged chr20 on SVG to compare it to LVG to see what we get.
 
 <img width="468" height="475" alt="image" src="https://github.com/user-attachments/assets/0b925ab7-f699-4315-ae8d-7d3d338e907e" />
 
+Which produced nothing:
 
+<img width="1304" height="663" alt="image" src="https://github.com/user-attachments/assets/a66f0827-eda0-4a72-85f9-341b4981bcaf" />
+
+Running a BUSCO comparison gives me this
 
