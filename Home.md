@@ -547,3 +547,5 @@ Which produced nothing:
 
 Running a BUSCO comparison gives me this
 
+[Chromosome20_sorted.tsv](https://github.com/user-attachments/files/25103347/Chromosome20_sorted.tsv)
+
