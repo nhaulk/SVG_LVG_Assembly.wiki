@@ -549,3 +549,16 @@ Running a BUSCO comparison gives me this
 
 [Chromosome20_sorted.tsv](https://github.com/user-attachments/files/25103347/Chromosome20_sorted.tsv)
 
+## 2/11/2026
+
+Deleted the telomere:
+
+<img width="311" height="302" alt="image" src="https://github.com/user-attachments/assets/22a846ab-49ed-4906-b67e-2065e008d921" />
+
+Which produced this dot plot:
+
+<img width="1288" height="683" alt="image" src="https://github.com/user-attachments/assets/075fa3f9-dc2b-48e6-b250-2696962497d3" />
+
+So it doesn't seem like there is much in terms of changes when you delete the telomeres. 
+
+
