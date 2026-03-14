@@ -561,4 +561,10 @@ Which produced this dot plot:
 
 So it doesn't seem like there is much in terms of changes when you delete the telomeres. 
 
+## 3/14/2026
 
+I sent Kelsey the files to be processed for any contaminants in the genome. It found a 20k Wolbachia chuck in LVG and a 10k Wolbachia chunk in SVG 
+
+The LVG Wolbachia chunk had start position 1 and end position 21418 in chromosome 1 so I just edited the bed file to start chromosome 1 at 21418. 
+
+The SVG chunk started at 16958091 and ended at 16967904. Conveniently enough, this is just the end of that chromosome so I manually shortened it that way.
