@@ -568,3 +568,14 @@ I sent Kelsey the files to be processed for any contaminants in the genome. It f
 The LVG Wolbachia chunk had start position 1 and end position 21418 in chromosome 1 so I just edited the bed file to start chromosome 1 at 21418. 
 
 The SVG chunk started at 16958091 and ended at 16967904. Conveniently enough, this is just the end of that chromosome so I manually shortened it that way.
+
+## 3/15/2026
+
+I went ahead and started the submission for both the genome and for the HiFi/HiC data. To start, I requested a aspera key on NCBI. This will be located in "/lustre/isaac24/proj/UTK0312/nathaniel.haulk/aspera_keys". I then need to upload these files to NCBI using: 
+
+`ascp -i <path/to/key_file> -QT -l100m -k1 -d` `<path/to/folder/containing files>` `subasp@upload.ncbi.nlm.nih.gov:uploads/coffmanlab336_gmail.com_7GkH59R8`
+
+I then moved all of our files to their own folder in /lustre/isaac24/proj/UTK0312/nathaniel.haulk/projects/Dlongi_genomes/Final_Submission_Files
+
+So, updating this with our data, 
+
