@@ -579,3 +579,26 @@ I then moved all of our files to their own folder in /lustre/isaac24/proj/UTK031
 
 So, updating this with our data, 
 
+## MitoHifi
+
+samtools faidx \
+>     /lustre/isaac24/scratch/nhaulk/Dlongi_genomes_USDA/LVG_Punaluu_Male/MT_purged_noec/LVG_Male_primary_purged_noec.fasta \
+>     "ctg00000054.1:29080-45351" > candidate_mito.fasta
+
+to get the best strands.
+
+Then 
+
+makeblastdb -in CM067966.1.fasta -dbtype nucl -out CM067966_db
+
+blastn -query candidate_mito.fasta \
+    -db CM067966_db \
+    -outfmt "6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore" \
+    -out candidate_vs_reference.txt
+
+cat candidate_vs_reference.txt
+
+to confirm giving:
+
+ctg00000054.1:29080-45351       CM067966.1      97.847  11428   83      90      4916    16272   16257   4922    0.0     19590
+ctg00000054.1:29080-45351       CM067966.1      99.858  4915    1       2       1       4915    4909    1       0.0     9033
