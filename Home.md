@@ -602,3 +602,45 @@ to confirm giving:
 
 ctg00000054.1:29080-45351       CM067966.1      97.847  11428   83      90      4916    16272   16257   4922    0.0     19590
 ctg00000054.1:29080-45351       CM067966.1      99.858  4915    1       2       1       4915    4909    1       0.0     9033
+
+
+## 6/16/26
+
+We're trying to figure out today why a few chunks didn't align correctly on genespace:
+
+<img width="1776" height="652" alt="image" src="https://github.com/user-attachments/assets/fae2caf7-fb1f-44b8-90f4-e1ebfdfb65c9" />
+
+### Test 1
+
+I started by moving the tiny red dot in this trash chunk:
+
+<img width="198" height="200" alt="image" src="https://github.com/user-attachments/assets/4b538a5a-a149-4eb2-ab0c-e14c4e0c701c" />
+
+to our scaffold 3:
+
+<img width="520" height="344" alt="image" src="https://github.com/user-attachments/assets/b2240046-8a01-4a7f-aec3-330b9c16c936" />
+
+
+The next thing i did was move scaffold 52: 
+
+<img width="86" height="95" alt="image" src="https://github.com/user-attachments/assets/d892cbc4-628d-48a9-8c99-883c75b0e8d4" />
+
+
+into chromosome 7. Multiple chunks are matching with 7, but this one showed the highest contact.
+
+Next, I moved scaffold 53 into into chromsome 9.
+
+The only chunk left with any contact to 16 is this (scaffold 49): 
+
+<img width="37" height="38" alt="image" src="https://github.com/user-attachments/assets/8c589a71-662b-4ddc-9924-6132ad1d1aca" />
+
+### Test 2
+
+Next, I tried moving this chunk(scaffold 49):
+
+<img width="43" height="44" alt="image" src="https://github.com/user-attachments/assets/67a252d1-a05a-4e18-b6c1-21a92cb53795" />
+
+
+ to chromosome 7 as that has the best match. I also cut the empty space down to be just the red portion. 
+
+ 
